@@ -4,7 +4,7 @@ All Osmi data (regardless of the test type) takes the form of CSV files with lin
 DK001	Constant Stimuli	3	male	78	f101499102049131 a111499102080450 2221499102082881 1111499102085114 0101499102086367	
 ```
 
-The first row is the ID assigned to the subject, and the second is the test type (either "Constant Stimuli", "Constant Stimuli (random order)" or "Staircase". The third row is gender ("male" or "female"), and the fourth is age (integer). The remaining column is the record of the test, which contains information about the timing of doses, their dilutions, as well as the order in which the doses were administered. Taking one of these as an example:
+The first row is the ID assigned to the subject, and the second is the test type (either "Constant Stimuli", "Constant Stimuli (random order)" or "Staircase". The third row is the score (specific *to* the test type chosen), the fourth is gender ("male" or "female"), and the fifth is age (integer). The remaining column is the record of the test, which contains information about the timing of doses, their dilutions, as well as the order in which the doses were administered. Taking one of these as an example:
 
 ```
  f101499102049131
