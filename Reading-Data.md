@@ -19,8 +19,8 @@ The first character here, the `f`, is a hexadecimal character representing the d
 - 9: 8
 - 5: 4
 
-The second character is the index of the red pen (i.e., the one with the odorant). This is an integer 0 to 2, representing where the pen was, left-to-right, on the Osmi screen. Note that this relies on the fact that it is assumed that test administrators will administer then pens in a certain order based on the order they are displayed on the screen.
+The second character, here the `1`, is the index of the red pen (i.e., the one with the odorant). This is an integer 0 to 2, representing where the pen was, left-to-right, on the Osmi screen. Note that this relies on the fact that it is assumed that test administrators will administer then pens in a certain order based on the order they are displayed on the screen.
 
-The third character indicates which pen the subject has chosen, in the same format as the previous character. **Thus, whether or not the subject guessed correctly on this round may be found by comparing the last two values.**
+The third character, here the `0` indicates which pen the subject has chosen, in the same format as the previous character. **Thus, whether or not the subject guessed correctly on this round may be found by comparing the last two values.**
 
-The remaining characters are the data in seconds (UNIX timestamp); the number of seconds since January 1 1970.
+The remaining characters, `149910204131`, are the date in seconds (UNIX timestamp); the number of seconds since January 1 1970.
